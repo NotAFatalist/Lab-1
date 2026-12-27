@@ -1,4 +1,19 @@
 # Lab-1
+Лабораторная работа №1 по Python: консольная графика с escape-символами, анимация, столбчатая диаграмма и график функции.
+
+![Python](https://img.shields.io/badge/python-3-blue)
+![Educational project](https://img.shields.io/badge/kind-educational%20project-blue)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey)
+
+![Social preview](assets/social-preview.png)
+
+## Содержание
+
+- [Лабораторная работа №1](#лабораторная-работа-1)
+- [Установка](#установка)
+- [Использование](#использование)
+- [Лицензия](#лицензия)
+
 ## Лабораторная работа №1
 
 **Задание**
@@ -30,7 +45,7 @@
 **Узоры**
 
 <p align="center">
-  <img src="lab2patterns.png" width="480" title="Patterns">
+  <img src="lab2patterns.png" width="480" title="Patterns" alt="Узоры, выведенные в консоли">
 </p>
 
 **Ссылки**
@@ -38,3 +53,22 @@
 Флаги разных стран: https://www.worldometers.info/geography/flags-of-the-world/  
 Об escape-последовательностях: https://docs-python.ru/tutorial/strokovye-bajtovye-literaly/escape-posledovatelnosti-python/  
 И ещё: https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797?permalink_comment_id=3857871  
+
+## Установка
+
+Проект использует только стандартную библиотеку Python.
+
+```bash
+git clone https://github.com/NotAFatalist/Lab-1.git
+cd Lab-1
+```
+
+## Использование
+
+```bash
+python main.py
+```
+
+## Лицензия
+
+Учебная работа. Исходный репозиторий — [ITMOPython-2022/Lab-1](https://github.com/ITMOPython-2022/Lab-1); лицензия в нём не заявлена, поэтому этот форк не перелицензирует чужой код.
